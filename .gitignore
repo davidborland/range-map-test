@@ -4,3 +4,10 @@ __pycache__/
 .ipynb_checkpoints/
 *.png
 *.geojson
+opencode.json
+
+# Keep .opencode source files, ignore local install artifacts
+.opencode/node_modules/
+.opencode/package-lock.json
+.opencode/mcp/node_modules/
+.opencode/mcp/package-lock.json
